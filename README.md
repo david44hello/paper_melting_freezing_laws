@@ -1,0 +1,25 @@
+# Metal Fins Minimize a Melting Slab's Latent-Heat Resistance Only If They Conduct Over Twice as Well as the Melting Material
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-30)  
+**Permanent record:** https://mathpreprints.org/WKRNZ.VWGKJ  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25771424  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25771423
+
+## Abstract
+
+Materials that melt can store much heat, but paraffin and similar materials conduct it badly, so engineers add metal fins and foams. What is the best that the metal can do? Take a slab that is heated from one face and contains a given volume fraction φ of a metal that conducts r times as well as the melting material. The latent-heat resistance of an arrangement bounds its time of complete melting from below and, with a correction for sensible heat, its mean melting time from above. We find, in closed form, the smallest value of this resistance over all three-dimensional arrangements of the metal. For 1 < r ≤ 2 fins are never optimal: the best place for the metal is behind the melting material, where it carries no heat. For r > 2 thin fins with ever finer spacing approach the smallest value, and no arrangement attains it. If φ is below φ_c = (r − 2)/(2(r − 1)), the fins become thinner by an explicit inverse-square formula; for φ ≥ φ_c they have constant thickness, and for φ > φ_c a cap of pure metal closes them. The proof tests the heat balance with functions that are fixed to the heated wall, so the moving boundary between solid and liquid never has to be known. The same method gives three more laws for bounded three-dimensional containers. When a slab melts from below, natural convection in the melt cannot raise the mean melting rate above an explicit ceiling of order Ra^(1/2) in the Rayleigh number, whatever shape the melting front takes. When it melts from above and starts at rest with little heat, the ceiling does not depend on Ra. For melting in metal foams, one ceiling covers conduction, Darcy flow and Brinkman flow. When heat is stored and released periodically by conduction, the dissipation has an explicit floor, and in the reduced one-dimensional problem with a sharp melting front the best possible charging dissipates exactly 4/3 times its share of the floor. A fifth law follows from the balance of free energy: an isotropic crystal that grows in the interior of a melt, with everything at the temperature of the cold wall at the start, gains at most the area 2/R* per unit of new solid volume, where R* is the critical nucleation radius. The laws for convection hold for weak solutions with the usual energy inequalities, and the law for crystals holds for smooth evolutions up to the first change of topology. We compare all five laws with simulations, and four of them with published data.
+
+## Contents
+
+- `paper/melting_freezing_laws_v1.pdf`: the paper (v1, 35 pages).
+- `paper/melting_freezing_laws_v1.tex`: its LaTeX source.
+- `paper/fig1_rb_and_darcy_bounds.pdf, paper/fig2_composite_3phase_opt.pdf, paper/fig3_cyclic_battery_ramp.pdf, paper/fig4_dendrite_3d_ceiling.pdf`: the figures.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
